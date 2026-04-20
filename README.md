@@ -1,0 +1,1 @@
+# Czysta Kanapa — strona internetowa

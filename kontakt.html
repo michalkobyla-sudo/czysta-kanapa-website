@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Czysta Kanapa Warszawa</title>
+  <meta name="description" content="Skontaktuj się z nami. Telefon, email, formularz kontaktowy. Działamy w Warszawie i okolicach.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="/index.html" class="nav-logo">Czysta <span>Kanapa</span></a>
+    <ul class="nav-links">
+      <li><a href="/index.html">Strona główna</a></li>
+      <li><a href="/oferta.html">Oferta</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/kontakt.html" class="active">Kontakt</a></li>
+      <li><a href="tel:+48500123456" class="nav-cta">📞 Zadzwoń</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label" style="color:var(--accent)">Jesteśmy do Twojej dyspozycji</span>
+    <h1>Kontakt</h1>
+    <p>Zadzwoń, napisz lub wyślij formularz — odpowiadamy w ciągu godziny.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 style="margin-bottom:24px; color:var(--text);">Dane kontaktowe</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Telefon</strong>
+            <span><a href="tel:+48500123456" style="color:var(--primary); font-weight:600;">+48 500 123 456</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <strong>Email</strong>
+            <span><a href="mailto:kontakt@czysta-kanapa.pl" style="color:var(--primary);">kontakt@czysta-kanapa.pl</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Obszar działania</strong>
+            <span>Warszawa i okolice (do 30 km)</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <strong>Godziny pracy</strong>
+            <span>Pn–Pt: 8:00–18:00<br>Sobota: 9:00–14:00</span>
+          </div>
+        </div>
+        <div style="background:var(--bg-alt); border-radius:var(--radius); padding:24px; margin-top:32px;">
+          <h4 style="margin-bottom:12px; color:var(--primary);">⚡ Szybka wycena</h4>
+          <p style="color:var(--text); font-size:0.95rem;">Zadzwoń i opisz co chcesz wyczyścić. Wyceniamy bezpłatnie przez telefon w kilka minut.</p>
+          <a href="tel:+48500123456" class="btn btn-green" style="margin-top:16px;">📞 Zadzwoń teraz</a>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Wyślij wiadomość</h3>
+        <form>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;" class="form-row">
+            <div class="form-group">
+              <label for="imie">Imię i nazwisko</label>
+              <input type="text" id="imie" name="imie" placeholder="Jan Kowalski" required>
+            </div>
+            <div class="form-group">
+              <label for="telefon">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="+48 500 000 000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jan@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="usluga">Interesująca usługa</label>
+            <select id="usluga" name="usluga">
+              <option value="">Wybierz usługę...</option>
+              <option>Tapicerka meblowa</option>
+              <option>Tapicerka samochodowa</option>
+              <option>Materace sypialniane</option>
+              <option>Pranie dywanów</option>
+              <option>Wykładziny dywanowe</option>
+              <option>Wózki dziecięce</option>
+              <option>Inne</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wiadomosc">Wiadomość</label>
+            <textarea id="wiadomosc" name="wiadomosc" placeholder="Opisz co chcesz wyczyścić, przybliżony rozmiar, lokalizację..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" style="width:100%; justify-content:center;">Wyślij wiadomość</button>
+          <p style="font-size:0.8rem; color:var(--text-muted); margin-top:12px; text-align:center;">Odpowiadamy w ciągu 1 godziny w dni robocze</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-placeholder">
+      🗺️ Mapa Google — do uzupełnienia po podaniu rzeczywistego adresu firmy
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Czysta <span>Kanapa</span></div>
+        <p>Profesjonalne czyszczenie tapicerki meblowej i samochodowej w Warszawie i okolicach. Ponad 18 lat doświadczenia.</p>
+      </div>
+      <div>
+        <h4>Usługi</h4>
+        <ul>
+          <li><a href="/oferta/tapicerka-meblowa.html">Tapicerka meblowa</a></li>
+          <li><a href="/oferta/tapicerka-samochodowa.html">Tapicerka samochodowa</a></li>
+          <li><a href="/oferta/materace.html">Materace</a></li>
+          <li><a href="/oferta/dywany.html">Dywany</a></li>
+          <li><a href="/oferta/wykladziny.html">Wykładziny</a></li>
+          <li><a href="/oferta/wozki-dzieciece.html">Wózki dziecięce</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <ul>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:+48500123456">+48 500 123 456</a></li>
+          <li><a href="mailto:kontakt@czysta-kanapa.pl">kontakt@czysta-kanapa.pl</a></li>
+          <li><span>Warszawa i okolice</span></li>
+          <li><span>Pn–Pt 8:00–18:00</span></li>
+          <li><span>Sb 9:00–14:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Czysta Kanapa. Wszystkie prawa zastrzeżone.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/main.js"></script>
+</body>
+</html>
